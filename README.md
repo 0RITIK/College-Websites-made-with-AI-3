@@ -1,73 +1,153 @@
-# Welcome to your Lovable project
+# Excellence University Website
 
-## Project info
+A modern, interactive website for Excellence University, showcasing academic excellence through cutting-edge web technologies and immersive user experiences.
 
-**URL**: https://lovable.dev/projects/52c0b0c4-d8bb-44a4-ba73-2ea24b484f43
+## 🌟 Features
 
-## How can I edit this code?
+- **3D Campus Visualization**: Interactive 3D scene built with Three.js and React Three Fiber
+- **Responsive Design**: Fully responsive layout optimized for all devices
+- **Smooth Animations**: Powered by Framer Motion and GSAP for fluid user interactions
+- **Modern UI Components**: Built with ShadCN UI and Tailwind CSS
+- **Academic Departments**: Showcase of Computer Science, Engineering, and Business programs
+- **Contact Integration**: Integrated contact forms and admission modals
+- **Performance Optimized**: Built with Vite for fast development and optimized builds
 
-There are several ways of editing your application.
+## 🚀 Technologies Used
 
-**Use Lovable**
+- **Frontend Framework**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS with custom gradients and animations
+- **UI Components**: ShadCN UI (Radix UI primitives)
+- **3D Graphics**: Three.js with React Three Fiber and Drei
+- **Animations**: Framer Motion and GSAP
+- **Routing**: React Router DOM
+- **State Management**: TanStack Query for data fetching
+- **Form Handling**: React Hook Form with Zod validation
+- **Icons**: Lucide React
+- **Charts**: Recharts for data visualization
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/52c0b0c4-d8bb-44a4-ba73-2ea24b484f43) and start prompting.
+## 📁 Project Structure
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+src/
+├── components/
+│   ├── ui/           # ShadCN UI components
+│   ├── Navigation.tsx
+│   └── AdmissionModal.tsx
+├── pages/
+│   ├── Homepage.tsx
+│   ├── AboutUs.tsx
+│   ├── Departments.tsx
+│   ├── ContactUs.tsx
+│   └── NotFound.tsx
+├── assets/           # Images and media files
+├── data/             # Static data files
+├── hooks/            # Custom React hooks
+└── lib/              # Utility functions
 ```
 
-**Edit a file directly in GitHub**
+## 🛠️ Installation & Setup
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd visionary-campus-main
+   ```
 
-**Use GitHub Codespaces**
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+3. **Start development server**
+   ```bash
+   npm run dev
+   ```
 
-## What technologies are used for this project?
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
 
-This project is built with:
+5. **Preview production build**
+   ```bash
+   npm run preview
+   ```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 📜 Available Scripts
 
-## How can I deploy this project?
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm run build:dev` - Build in development mode
+- `npm run lint` - Run ESLint for code quality
+- `npm run preview` - Preview production build locally
 
-Simply open [Lovable](https://lovable.dev/projects/52c0b0c4-d8bb-44a4-ba73-2ea24b484f43) and click on Share -> Publish.
+## 🎨 Key Components
 
-## Can I connect a custom domain to my Lovable project?
+### Homepage
+- Hero section with 3D campus scene
+- Quick stats and navigation cards
+- Smooth scroll animations and interactive elements
 
-Yes, you can!
+### Departments
+- Showcase of academic departments (CS, Engineering, Business)
+- Interactive cards with hover effects
+- Detailed program information
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### Navigation
+- Responsive navigation bar
+- Mobile-friendly hamburger menu
+- Smooth scroll to sections
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+### 3D Scene
+- OrbitControls for user interaction
+- Animated floating elements
+- Dynamic lighting and materials
+
+## 🎯 Academic Programs
+
+The website features three main departments:
+
+1. **Computer Science** - Cutting-edge technology education
+2. **Engineering** - Innovation and problem-solving focus
+3. **Business** - Leadership and entrepreneurship training
+
+## 📱 Responsive Design
+
+- Mobile-first approach with Tailwind CSS
+- Adaptive layouts for tablets and desktops
+- Touch-friendly interactions
+- Optimized performance across devices
+
+## 🚀 Deployment
+
+The project is optimized for deployment on modern hosting platforms:
+
+- **Vercel**: Recommended for React apps
+- **Netlify**: Great for static sites with forms
+- **GitHub Pages**: Free hosting option
+
+Simply run `npm run build` and deploy the `dist` folder.
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 📞 Contact
+
+Excellence University
+- Website: [excellence-university.edu](https://excellence-university.edu)
+- Email: admissions@excellence-university.edu
+- Twitter: [@excellence_uni](https://twitter.com/excellence_uni)
+
+---
+
+*Built with ❤️ for academic excellence and innovation*
